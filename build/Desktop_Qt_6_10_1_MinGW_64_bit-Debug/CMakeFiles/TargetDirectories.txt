@@ -1,0 +1,9 @@
+D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/SearchEngine.dir
+D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install.dir
+D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/SearchEngine_autogen_timestamp_deps.dir
+D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/SearchEngine_autogen.dir

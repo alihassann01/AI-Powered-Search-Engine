@@ -1,0 +1,126 @@
+Search Engine Technology and Information Retrieval
+
+A search engine is a software system designed to search for information.
+Modern search engines use sophisticated algorithms to rank results.
+
+Components of a Search Engine:
+
+1. Web Crawler
+   Automatically browses the web to discover pages.
+   Follows links and indexes new content.
+   Respects robots.txt for crawling permissions.
+
+2. Indexer
+   Processes crawled content and builds indexes.
+   Creates inverted index mapping words to documents.
+   Stores metadata like title, URL, and content.
+
+3. Query Processor
+   Parses user queries and processes them.
+   Handles spell correction and query expansion.
+   Applies search algorithms to find matches.
+
+4. Ranking Algorithm
+   Determines relevance of search results.
+   Uses various signals like TF-IDF, PageRank.
+   Machine learning for modern ranking systems.
+
+TF-IDF (Term Frequency - Inverse Document Frequency):
+
+TF-IDF is a numerical statistic reflecting word importance.
+
+Term Frequency (TF):
+How often a word appears in a document.
+TF = count(word) / total_words_in_doc
+
+Inverse Document Frequency (IDF):
+How rare a word is across all documents.
+IDF = log(total_docs / docs_containing_word)
+
+TF-IDF = TF × IDF
+
+Higher TF-IDF means the word is more important in that document.
+
+PageRank Algorithm:
+
+Developed by Google founders Larry Page and Sergey Brin.
+Measures importance of web pages based on links.
+Pages with more quality incoming links rank higher.
+
+Formula: PR(A) = (1-d) + d × Σ(PR(Ti)/C(Ti))
+Where:
+- d = damping factor (usually 0.85)
+- Ti = pages linking to page A
+- C(Ti) = number of outbound links from Ti
+
+Inverted Index:
+
+An inverted index maps words to document locations.
+Essential data structure for search engines.
+
+Example:
+"algorithm" -> [doc1: pos 5, 23], [doc3: pos 12]
+"search" -> [doc1: pos 1], [doc2: pos 8, 15]
+
+This allows O(1) lookup to find documents containing a word.
+
+String Matching in Search:
+
+1. Exact Match
+   Find documents containing exact phrase.
+   Use KMP or Rabin-Karp algorithms.
+
+2. Fuzzy Match
+   Find documents with similar words.
+   Levenshtein distance for spelling errors.
+
+3. Wildcard Search
+   Support for * and ? patterns.
+   Suffix trees for efficient matching.
+
+Modern Search Features:
+
+1. Autocomplete
+   Suggest queries as user types.
+   Based on popular searches and user history.
+
+2. Spell Correction
+   Detect and correct spelling errors.
+   "Did you mean..." suggestions.
+
+3. Semantic Search
+   Understand meaning, not just keywords.
+   Word embeddings and neural networks.
+
+4. Personalization
+   Customize results based on user profile.
+   Location, history, preferences.
+
+5. Voice Search
+   Natural language processing for spoken queries.
+   Growing with smart assistants.
+
+Search Engine Optimization (SEO):
+
+Techniques to improve website ranking:
+- Quality content
+- Relevant keywords
+- Mobile-friendly design
+- Fast page loading
+- Backlinks from quality sites
+
+Evaluation Metrics:
+
+1. Precision
+   Relevant results / Total results returned
+
+2. Recall
+   Relevant results returned / Total relevant results
+
+3. F1 Score
+   Harmonic mean of precision and recall
+
+Conclusion:
+Search engines are complex systems combining algorithms and data structures.
+Understanding these concepts helps build better search applications.
+TF-IDF and inverted indexes are fundamental to information retrieval.

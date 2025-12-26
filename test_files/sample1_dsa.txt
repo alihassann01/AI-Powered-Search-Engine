@@ -1,0 +1,106 @@
+Introduction to Data Structures and Algorithms
+
+Data structures are specialized formats for organizing, processing, retrieving and storing data. 
+The correct selection of data structures is crucial for writing efficient algorithms.
+
+Common Data Structures:
+
+1. Arrays
+   An array is a collection of elements stored at contiguous memory locations. 
+   Arrays provide O(1) access time for random access operations.
+   The main disadvantage is fixed size and expensive insertion/deletion.
+
+2. Linked Lists
+   A linked list is a linear data structure where elements are stored in nodes.
+   Each node contains data and a pointer to the next node.
+   Linked lists allow dynamic memory allocation and efficient insertion/deletion.
+
+3. Stacks
+   A stack is a LIFO (Last In First Out) data structure.
+   Main operations: push (insert), pop (remove), peek (view top element).
+   Stacks are used in function call management, expression evaluation, and backtracking.
+
+4. Queues
+   A queue is a FIFO (First In First Out) data structure.
+   Main operations: enqueue (insert), dequeue (remove).
+   Queues are used in BFS, scheduling, and buffering.
+
+5. Trees
+   A tree is a hierarchical data structure with a root node and subtrees.
+   Binary trees have at most two children per node.
+   Binary Search Trees (BST) maintain sorted order for efficient searching.
+
+6. Graphs
+   A graph consists of vertices (nodes) connected by edges.
+   Can be directed or undirected, weighted or unweighted.
+   Used to model relationships and networks.
+
+7. Hash Tables
+   Hash tables use a hash function to map keys to indices.
+   Provide O(1) average case for insert, delete, and search operations.
+   Collision resolution: chaining, open addressing.
+
+8. Heaps
+   A heap is a complete binary tree satisfying the heap property.
+   Max heap: parent is greater than or equal to children.
+   Min heap: parent is less than or equal to children.
+   Used in priority queues and heap sort algorithm.
+
+Searching Algorithms:
+
+1. Linear Search - O(n)
+   Sequential search through each element.
+   
+2. Binary Search - O(log n)
+   Divide and conquer on sorted arrays.
+   
+3. Interpolation Search
+   Improved binary search for uniformly distributed data.
+
+Sorting Algorithms:
+
+1. Bubble Sort - O(n^2)
+   Adjacent element comparison and swapping.
+   
+2. Selection Sort - O(n^2)
+   Find minimum and place at beginning.
+   
+3. Insertion Sort - O(n^2)
+   Build sorted array one element at a time.
+   
+4. Merge Sort - O(n log n)
+   Divide, sort, and merge. Stable sort.
+   
+5. Quick Sort - O(n log n) average
+   Partition-based divide and conquer.
+   
+6. Heap Sort - O(n log n)
+   Build heap and extract elements.
+
+String Matching Algorithms:
+
+1. Naive Pattern Matching - O(nm)
+   Compare pattern at each position.
+   
+2. KMP (Knuth-Morris-Pratt) - O(n+m)
+   Use failure function to skip comparisons.
+   
+3. Rabin-Karp - O(n+m) average
+   Use rolling hash for pattern matching.
+   
+4. Boyer-Moore
+   Bad character and good suffix heuristics.
+
+Time Complexity Analysis:
+
+Big O Notation describes the upper bound of algorithm complexity.
+Common complexities: O(1), O(log n), O(n), O(n log n), O(n^2), O(2^n)
+
+Space Complexity:
+Measures memory usage of an algorithm.
+Important for embedded systems and large datasets.
+
+Conclusion:
+Understanding data structures and algorithms is fundamental to computer science.
+The right choice of data structure can dramatically improve performance.
+Practice implementing these concepts to master programming.

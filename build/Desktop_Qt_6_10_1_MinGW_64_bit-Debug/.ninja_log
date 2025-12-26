@@ -1,0 +1,27 @@
+# ninja log v6
+87	2402	7876338928707061	SearchEngine_autogen/timestamp	9f1624b0875b89c4
+75	137	7875571718450646	CMakeFiles/clean.additional	adcc2f785672e3a3
+87	2402	7876338928707061	D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/SearchEngine_autogen/mocs_compilation.cpp	9f1624b0875b89c4
+87	2402	7876338928707061	SearchEngine_autogen/mocs_compilation.cpp	9f1624b0875b89c4
+138	175	7875571719093393	clean	101d0f6048d5fe99
+87	2402	7876338928707061	D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/SearchEngine_autogen/timestamp	9f1624b0875b89c4
+2408	13348	7876338930676772	CMakeFiles/SearchEngine.dir/SearchEngine_autogen/mocs_compilation.cpp.obj	93533c4866140f64
+15215	17491	7876339058732483	SearchEngine.exe	ca2e2b02764b31
+2416	15214	7876338930736778	CMakeFiles/SearchEngine.dir/mainwindow.cpp.obj	e8d2f0cf0602559b
+2424	7422	7876338930830687	CMakeFiles/SearchEngine.dir/src/OllamaClient.cpp.obj	a5c6d7fe9d3e5b17
+2443	13105	7876338931010185	CMakeFiles/SearchEngine.dir/main.cpp.obj	15af4e51c8d04272
+3208	5341	7875571752836700	CMakeFiles/SearchEngine.dir/src/FileParser.cpp.obj	81db29a5270c655
+3215	7207	7875571752897406	CMakeFiles/SearchEngine.dir/src/InvertedIndex.cpp.obj	42e0540b790bf276
+3201	7232	7875571752754913	CMakeFiles/SearchEngine.dir/src/FileManager.cpp.obj	167ef968ccb222dd
+688	3088	7876182984432414	CMakeFiles/SearchEngine.dir/src/Ranker.cpp.obj	3b613bde8ba3f8b9
+698	2772	7876182984542407	CMakeFiles/SearchEngine.dir/src/StringMatcher.cpp.obj	120a5676eb5bc2d9
+8122	11067	7875571801968464	CMakeFiles/SearchEngine.dir/src/Trie.cpp.obj	2936cc39978402ab
+2435	10400	7876338930929711	CMakeFiles/SearchEngine.dir/src/SearchEngine.cpp.obj	101c5987562a39bb
+8496	11527	7875571805709917	CMakeFiles/SearchEngine.dir/src/Utils.cpp.obj	ca0e8178d25efc1b
+9397	14704	7875571814716826	CMakeFiles/SearchEngine.dir/src/WordGraph.cpp.obj	76b82f24d9c5e4f6
+38	516	7884846158740491	SearchEngine_autogen/timestamp	9f1624b0875b89c4
+38	516	7884846158740491	SearchEngine_autogen/mocs_compilation.cpp	9f1624b0875b89c4
+38	516	7884846158740491	D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/SearchEngine_autogen/timestamp	9f1624b0875b89c4
+38	516	7884846158740491	D:/Users/alihassann/OneDrive - Higher Education Commission/Documents/SearchEngine/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/SearchEngine_autogen/mocs_compilation.cpp	9f1624b0875b89c4
+521	9227	7884846163566835	CMakeFiles/SearchEngine.dir/mainwindow.cpp.obj	e8d2f0cf0602559b
+9228	12570	7884846250635965	SearchEngine.exe	ca2e2b02764b31
